@@ -20,7 +20,7 @@ public class MainActivity extends Activity {
         settings.setUseWideViewPort(true);
         webView.setWebViewClient(new WebViewClient());
         setContentView(webView);
-        webView.loadUrl("https://tahvi.top");
+        webView.loadUrl("https://food.darklayer.top");
     }
 
     @Override
