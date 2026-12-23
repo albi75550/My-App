@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
         settings.setUseWideViewPort(true);
         webView.setWebViewClient(new WebViewClient());
         setContentView(webView);
-        webView.loadUrl("https://bebsa.top");
+        webView.loadUrl("https://site.darklayer.top");
         checkForUpdate();
     }
 
